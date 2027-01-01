@@ -36,4 +36,4 @@ CLI 完整步骤、DSH 配置与工具调用示例见仓库 `INSTALL_CLI.md`。
 
 ## 许可
 
-Apache License 2.0；基础模型 Qwen/Qwen3.5-4B（Apache-2.0）；修改声明见 `模型卡.md`。
+Apache License 2.0；基于千问大模型训练推理逻辑自研（底座 Qwen3.5-4B，Apache-2.0）；声明见 `模型卡.md`。

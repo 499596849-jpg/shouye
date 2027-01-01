@@ -5,7 +5,7 @@
 - **名称**：Shouye V1.3 flash（守夜 / 蓝色小肥鱼 / 大肥鱼）
 - **版本**：V1.3 flash（上一版叫「守夜大模型 v2.1.1」，本次改名并打开思考）
 - **开发者署名**：小柴 开发
-- **基础模型**：Qwen/Qwen3.5-4B（Apache-2.0）；QLoRA 微调 + GGUF Q5_K_M，详见 [模型卡.md](模型卡.md)
+- **模型说明**：基于千问大模型训练推理逻辑自研（底座 Qwen3.5-4B，Apache-2.0）；QLoRA 微调 + GGUF Q5_K_M，详见 [模型卡.md](模型卡.md)
 - **许可**：Apache License 2.0（见 `LICENSE`）
 
 ## 这一版变了什么
@@ -114,7 +114,7 @@ GitHub Release：tag **`v1.3-flash`**，Release 名 **Shouye V1.3 flash**（模�
 | `训练数据/` | 脱敏后的真实问答：`守夜问答.json`、`train.jsonl`、`val.jsonl` |
 | `训练/` | `train_qlora.py`、`评测.py`、LoRA 适配器、训练日志 |
 | `INSTALL_CLI.md` | CLI 安装 / 合并校验 / DSH 接入 / 工具调用示例 |
-| `LICENSE` / `模型卡.md` | Apache-2.0 原文；基础模型、许可与修改声明 |
+| `LICENSE` / `模型卡.md` | Apache-2.0 原文；千问底座、许可与自研训练推理说明 |
 
 ## 评测结果
 
@@ -124,5 +124,5 @@ GitHub Release：tag **`v1.3-flash`**，Release 名 **Shouye V1.3 flash**（模�
 ## 许可与修改声明
 
 - 本仓库的微调适配器与合并产物按 **Apache License 2.0** 提供，全文见 `LICENSE`。
-- 基础模型：**Qwen/Qwen3.5-4B**（Apache-2.0）。修改说明：在基础权重上做了 QLoRA 微调、合并适配器并量化为 GGUF Q5_K_M。详见 `模型卡.md`。
+- 模型说明：基于千问大模型训练推理逻辑自研（底座 **Qwen3.5-4B**，Apache-2.0）；基于底座权重做 QLoRA 微调、合并适配器并量化为 GGUF Q5_K_M。详见 `模型卡.md`。
 - 分发时请保留 `LICENSE` 与 `模型卡.md` 中的来源与修改声明。
