@@ -1,0 +1,16 @@
+模型/
+运行程序/
+发布/
+日志/
+训练/Qwen3.5-4B/
+训练/Qwen3.5-4B-text/
+训练/_venv/
+训练/wheels/
+训练/llama_scripts/
+训练/lora-out/checkpoint/
+训练/lora-out/epoch1/
+训练/*.log
+训练/*.err.log
+训练/train.pid
+__pycache__/
+*.pyc
