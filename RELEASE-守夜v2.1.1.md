@@ -25,13 +25,22 @@
 
 ### GitHub Release（模型拆成 2 卷，每卷 < 2GB）
 
-把 `守夜v2.1.1.gguf.part1` 和 `守夜v2.1.1.gguf.part2` 下到同一目录，然后：
+GitHub 会剥掉附件名里的中文，所以 GitHub 上的附件名是 ASCII：
+
+| GitHub 附件 | 对应 |
+|---|---|
+| `shouye-v2.1.1.gguf.part1` + `shouye-v2.1.1.gguf.part2` | 守夜v2.1.1.gguf 的两卷 |
+| `shouye-v2.1.1-runtime.zip` | 守夜v2.1.1-运行程序.zip |
+| `shouye-v2.1.1-src.zip` | 守夜v2.1.1-源码与资料.zip |
+| `shouye-v2.1.1.sha256` | 校验值（文件名列的是中文名） |
+
+把 `shouye-v2.1.1.gguf.part1` 和 `shouye-v2.1.1.gguf.part2` 下到同一目录，然后：
 
 ```bat
-copy /b 守夜v2.1.1.gguf.part1 + 守夜v2.1.1.gguf.part2 守夜v2.1.1.gguf
+copy /b shouye-v2.1.1.gguf.part1 + shouye-v2.1.1.gguf.part2 守夜v2.1.1.gguf
 ```
 
-合并后用 `守夜v2.1.1.sha256` 校验 `守夜v2.1.1.gguf`。
+合并后用 `shouye-v2.1.1.sha256` 里 `守夜v2.1.1.gguf` 那一行的值校验。`shouye-v2.1.1-runtime.zip` 解压到根目录得到 `运行程序\llama\`；`shouye-v2.1.1-src.zip` 解压到根目录（与中文名的两个压缩包内容相同）。
 
 ## 安装 / 启动
 
